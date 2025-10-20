@@ -1,7 +1,7 @@
 import { createMemoryHistory, createRouter } from 'vue-router'
 
-import Analytics from '@/pages/AnalyticsPage.vue'
-import Tasks from '@/pages/TasksPage.vue'
+import Analytics from '@/views/AnalyticsPage.vue'
+import Tasks from '@/views/TasksPage.vue'
 
 const routes = [
   { path: '/', component: Analytics },
